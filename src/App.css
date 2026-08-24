@@ -1,0 +1,28 @@
+/* Contenedor general de la aplicación */
+.layout {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Encabezado y menú de navegación */
+.header {
+  text-align: center;
+  padding: 24px 0 8px;
+}
+
+
+
+h1{
+ text-align: center;
+}
+.imagen2{
+ width: 200px;
+ height: 150px;
+}
+nav {
+ padding-right: 50px;
+}
